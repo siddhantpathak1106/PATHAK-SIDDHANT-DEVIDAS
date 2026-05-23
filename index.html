@@ -1,0 +1,79 @@
+<html>
+<head> 
+<title> complaint / support form </title>
+
+<style>
+    body {
+        background-color: beige;
+        font-family: Arial, sans-serif;
+        color: black;
+    }
+
+    h1 {
+        color: maroon;
+        text-align: center;
+    }
+
+    form {
+        background-color: beige;
+        padding: 20px;
+        border-radius: 10px;
+        width: 300px;
+        margin: auto;
+    }
+
+    input, select, textarea {
+        width: 100%;
+        padding: 5px;
+        margin-top: 5px;
+    }
+
+    button {
+        padding: 8px;
+        width: 100%;
+        background-color: maroon;
+        color: white;
+        border: none;
+        cursor: pointer;
+    }
+</style>
+
+</head>
+
+<body> 
+
+<h1><b><i><u>Support / Complaint Form</u></i></b></h1> 
+
+<form id="Support Form">
+
+<label>Full Name:</label>
+<input type="text" required><br><br>
+
+<label>Email:</label>
+<input type="email" required><br><br>
+
+<label>Phone Number:</label>
+<input type="tel" required><br><br>
+
+<label>Complaint Category:</label>
+<select>
+<option value="">Select Category</option>
+<option>Technical Issue</option>
+<option>Service Complaint</option>
+<option>Billing Problem</option>
+<option>General Query</option>
+</select><br><br>
+
+<label>Describe Your Issue:</label>
+<textarea rows="2" required></textarea>
+<br><br>
+
+<label>Upload Supporting File</label>
+<input type="file" required><br><br>
+
+<button type="submit">Submit Complaint</button>
+
+</form>
+
+</body>
+</html>
